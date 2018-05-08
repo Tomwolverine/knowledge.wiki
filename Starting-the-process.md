@@ -1,0 +1,2 @@
+Welcome to the knowledge wiki!
+This is were I will try and put down some of my gleaned knowledge to help me understand different topics.  I am creating this on the suggestion of a video by Brooks Patton, one of my instructors at Galvanize.  Shout out to Kyle Coberly since it was process.  https://www.youtube.com/watch?v=lsH0zcnfGGQ.
